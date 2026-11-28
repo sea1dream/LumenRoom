@@ -1,0 +1,5 @@
+{
+  "missingCMake": "未找到 CMake。请安装 CMake 和 Visual Studio 的「使用 C++ 的桌面开发」组件。",
+  "buildComplete": "构建和测试已完成。运行 bin\\LumenRoom.exe 或双击 run.cmd 即可启动。",
+  "buildFirst": "尚未找到程序，请先运行 build.cmd 完成构建。按任意键退出。"
+}

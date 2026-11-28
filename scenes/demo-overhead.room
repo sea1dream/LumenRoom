@@ -1,0 +1,14 @@
+# 房间材质编号：0 为漫反射，1 为镜面，2 为玻璃
+version 1
+preset 1
+wall_color 0.170000002 0.460000008 0.569999993
+object_color 0.970000029 0.99000001 1
+object_material 0
+light_power 15
+light_position 0 0
+light_size 1.29999995
+object_position -0.850000024 0.550000012
+camera_position 0 2.81327438 0
+camera_target 0 1.29999995 0
+camera_fov 83
+camera_pole_yaw 2.36800003

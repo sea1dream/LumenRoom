@@ -1,0 +1,10 @@
+/build/
+/bin/
+/output/
+/test-output/
+/.vs/
+/.vscode/
+/runs/
+*.user
+imgui.ini
+__pycache__/

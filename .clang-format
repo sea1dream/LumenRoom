@@ -1,0 +1,39 @@
+Language:        Cpp
+BasedOnStyle:    Google
+
+# ============================================
+# 1. 消除难看的内部对齐空白
+# ============================================
+AlignConsecutiveAssignments: false
+AlignConsecutiveDeclarations: false
+
+# ============================================
+# 2. 缓解紧凑感：强制补全大括号与空行
+# ============================================
+InsertBraces: true
+SeparateDefinitionBlocks: Always
+MaxEmptyLinesToKeep: 2
+
+# ============================================
+# 3. 基础缩进与折行控制
+# ============================================
+IndentWidth:     4           
+ColumnLimit:     100         
+AccessModifierOffset: -4     
+AllowShortBlocksOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+AllowShortLambdasOnASingleLine: All 
+
+# ============================================
+# 4. 视觉与工程化细节
+# ============================================
+AlignOperands:   Align       
+AlignTrailingComments: true  
+PointerAlignment: Left       
+SpacesInAngles:  false       
+SpaceBeforeParens: ControlStatements 
+# 保留命名空间右花括号后的中文注释。
+FixNamespaceComments: false   
+SortIncludes:    CaseSensitive

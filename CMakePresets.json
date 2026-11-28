@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {"name":"vs2026-x64","generator":"Visual Studio 18 2026","architecture":"x64","binaryDir":"${sourceDir}/build","cacheVariables":{"LUMEN_BUILD_GUI":"ON"}}
+  ],
+  "buildPresets": [{"name":"release","configurePreset":"vs2026-x64","configuration":"Release"}],
+  "testPresets": [{"name":"release","configurePreset":"vs2026-x64","configuration":"Release","output":{"outputOnFailure":true}}]
+}
